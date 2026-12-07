@@ -1,0 +1,72 @@
+# User Interface in the AI Era — Redefining the Relationship Between Humans and AI
+
+> A structural analysis by Satoshi Yamauchi (山内怜史), AI Strategist,
+> examining how, as AI began to act before being asked in 2026 (Meta's
+> Muse, OpenAI's dots, Google's Gemini Tasks, Apple's Siri AI), the
+> relationship between humans and AI started shifting from "humans
+> operate, AI responds" to "humans delegate, AI acts, humans verify."
+> The book's core message: the stronger AI becomes, the more the job of
+> the user interface shifts from "making people operate" to "deciding
+> where, and in what unit, people make judgments." Its primary readers
+> are designers of user interfaces; each chapter also closes with
+> implications for business.
+
+## Book Content
+
+- [Full text (Japanese)](docs/jp/user-interface-in-the-ai-era_JP.md): 序章・全5章・終章収録
+- [Full text (English)](docs/en/user-interface-in-the-ai-era_EN.md): Complete English edition
+
+## Key Facts (as stated in the book)
+
+- The book is built on a central contradiction: the stronger AI becomes,
+  the more human verification it needs — yet the more confirmations are
+  added, the more people approve without reading, which pushes products
+  toward reducing confirmations themselves
+
+- The book cites Anthropic's published data on Claude Code: users
+  approved 93% of manual permission prompts as they were; in a test with
+  disguised dangerous commands, people stopped 13.6% (143 of 1,053),
+  while the automated classifier stopped 89%. The book separates the two
+  kinds of numbers: a high approval rate alone is not a bad sign, since
+  many requests may in fact be safe; the problem is the 13.6%. It also
+  treats these developer-tool figures only as an analogy for consumer
+  products
+
+- The book poses four design questions: where the machine should stop an
+  action without returning it to a person; in what unit a decision
+  should be returned to a person (a single action, a plan, or a result);
+  how to show enough information to judge at the moment it is returned;
+  and how to handle what cannot be undone
+
+- The book sorts companies' answers into four types, each with its
+  weakness: letting a machine classifier decide (e.g., Claude Code's
+  auto mode); stopping only hard-to-undo actions such as sending or
+  buying; letting people choose the scope of permission (e.g., "this
+  time only" or "always allow"); and redesigning the interaction itself
+  (Mira Murati's Thinking Machines Lab)
+
+- The book argues that approval screens cannot protect two things: paths
+  that bypass the screen (OS permissions, accessibility, notification
+  access) and actions that cannot be undone after execution
+
+- The book argues that the counterparts of the interface now include
+  people around the user (e.g., camera indicator lights on smart
+  glasses) and AI agents acting on users' behalf (e.g., Walmart's
+  agent-specific profile, entry point, and terms announced in October
+  2026, which let customers choose per-purchase approval or a spending
+  limit)
+
+- The book does not predict that "screens will disappear." It writes the
+  future as branches rather than predictions, and names observation
+  points that can be checked in 2027
+
+## Author & Full Catalog
+
+This book is one of 20+ open-source books by Satoshi Yamauchi (山内怜史),
+AI Strategist & Business Designer at Sun Asterisk Inc., Founder of
+Leading.AI. It connects to the author's "The 10:80:10 Principle" and
+"The Redesign of Design Strategy."
+
+> **Author profile & all definitions (10:80:10 Rule, Depth & Velocity, BTC
+> Crossover) are maintained centrally at the organization hub:**
+> **https://github.com/Leading-AI-IO**
