@@ -16,11 +16,11 @@
 > **Definition**
 >
 > **This book** is a structural analysis by Satoshi Yamauchi (山内怜史), AI
-> Strategist, examining how, as AI began to act before being asked in 2026,
-> the relationship between humans and AI started shifting from "humans
-> operate, AI responds" to "humans delegate, AI acts, humans verify" —
-> arguing that the job of the user interface is moving from "making people
-> operate" to "deciding where, and in what unit, people make judgments."
+> Strategist, that starts from 2026, when AI began to act on people's behalf.
+> It breaks the relationship between humans and AI into four questions — who
+> starts, who decides, who takes responsibility, and who the relationship is
+> between — and argues that redefining that relationship means reconnecting
+> every action of AI to the purpose a person set.
 >
 > *Author & full catalog: [github.com/Leading-AI-IO](https://github.com/Leading-AI-IO)*
 
@@ -28,18 +28,24 @@
 
 ## 📖 Overview
 
-In 2026, AI began to act before being asked. Meta released Muse, OpenAI released dots, Google released Gemini Tasks, and Apple released Siri AI. The major companies, one after another, sent out AI that acts on people's behalf. The relationship between humans and AI began to shift from "humans operate, AI responds" to **"humans delegate, AI acts, humans verify."**
+What is AI to you? Most people would say "a useful tool." But in 2026, the companies that build AI began calling it an "agent." Meta released Muse, OpenAI released dots, Google released Gemini Tasks, and Apple released Siri AI, and AI began operating apps and websites on people's behalf. A tool is something people use; an agent is someone people entrust. With AI standing between people and their systems, the relationship between humans and AI began to shift from "humans operate, AI responds" to **"humans delegate, AI acts, humans verify."**
 
-This shift carries a contradiction. The stronger AI becomes, the more human verification it needs. Yet the more confirmations we add, the more people press "approve" without reading. According to Anthropic, Claude Code users approved 93% of manual permission prompts as they were. In a test where dangerous commands were disguised and slipped in, people stopped 13.6% of them, while the automated classifier stopped 89%. That is why products are moving toward reducing confirmations themselves.
+This book treats the interface not as the look of a screen but as **the arrangement between people and computers.** It breaks the relationship between humans and AI into four questions.
 
-This book captures this structural change in one sentence: **the stronger AI becomes, the more the job of the interface shifts from "making people operate" to "deciding where, and in what unit, people make judgments."** From there, it poses four questions that designers now face.
+| The question that shapes the relationship | Chapter |
+| --- | --- |
+| 1. Who starts? | Chapter 1: Who Opens the Screen? |
+| 2. Who decides? | Chapter 2: When Human Confirmation Stops Working, in What Unit Do We Return Decisions to People? |
+| 3. Who takes responsibility? | Chapter 3: How Do We Handle What Approval Screens Cannot Protect? |
+| 4. Who is the relationship between? | Chapter 4: Is the User the Only Counterpart of the Interface? |
 
-1. Where should the machine stop an action, without returning it to a person?
-2. In what unit should a decision be returned to a person (a single action / a plan / a result)?
-3. At the moment it is returned, how do we show enough information to make a judgment?
-4. How do we handle what cannot be undone?
+This shift carries a contradiction. The stronger AI becomes, the more human verification it needs. Yet the more confirmations we add, the more people press "approve" without reading. According to Anthropic, Claude Code users approved 97% of permission prompts. In a test where a dangerous command was slipped in, people stopped 13.6% of them (143 of 1,053), while the automated classifier stopped 89%. Yet when shown a plan for the work, users rejected 39% of plans. Human judgment works poorly at the level of single actions and works at the level of plans.
 
-This book does not predict that "screens will disappear." Nor is it a catalog of approval-screen patterns. It is an open-source book that connects, in a single line, where the place of human judgment has moved — drawing on how companies designed their products, research findings, moves toward regulation and bans, and the words of the people who build AI. Its primary readers are designers of user interfaces. Each chapter closes with "Implications for Business," so that business people thinking about the future of their business can also use it. The final chapter, after facts and structure have been laid out, presents the author's view of the ideal relationship between humans and AI.
+The book's claim is one sentence: **the stronger AI becomes, the more the job of the interface shifts from "making people operate" to "deciding where, and in what unit, people make judgments."** Chapter 5 describes where the relationship is heading not as a prediction but as three branches, and names observation points that can be checked in 2027.
+
+The final chapter starts from the author's "10:80:10 Principle" and gives the book's answer: **redefining the relationship between humans and AI means reconnecting every action of AI to the purpose a person set.** Confirmation fails not because there are too many confirmations, but because they are designed as approval rather than as evaluation.
+
+This book does not predict that "screens will disappear." Nor is it a catalog of approval-screen patterns. Its primary readers are designers of user interfaces. Each chapter closes with "Implications for Designers" and "Implications for Business People," so that business people thinking about the future can also use it.
 
 ---
 
@@ -54,12 +60,12 @@ This book does not predict that "screens will disappear." Nor is it a catalog of
 
 ## 📑 Table of Contents
 
-- **Prologue:** What Just Happened
+- **Prologue:** Where Is the Relationship Between Humans and AI Decided?
 - **Chapter 1:** Who Opens the Screen?
 - **Chapter 2:** When Human Confirmation Stops Working, in What Unit Do We Return Decisions to People?
 - **Chapter 3:** How Do We Handle What Approval Screens Cannot Protect?
 - **Chapter 4:** Is the User the Only Counterpart of the Interface?
-- **Chapter 5:** What Will Be Decided Next
+- **Chapter 5:** What Will Be Decided Next?
 - **Final Chapter:** Where Does the Ideal Relationship Between Humans and AI Lie?
 
 ---

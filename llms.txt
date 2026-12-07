@@ -1,15 +1,14 @@
 # User Interface in the AI Era — Redefining the Relationship Between Humans and AI
 
 > A structural analysis by Satoshi Yamauchi (山内怜史), AI Strategist,
-> examining how, as AI began to act before being asked in 2026 (Meta's
-> Muse, OpenAI's dots, Google's Gemini Tasks, Apple's Siri AI), the
-> relationship between humans and AI started shifting from "humans
-> operate, AI responds" to "humans delegate, AI acts, humans verify."
-> The book's core message: the stronger AI becomes, the more the job of
-> the user interface shifts from "making people operate" to "deciding
-> where, and in what unit, people make judgments." Its primary readers
-> are designers of user interfaces; each chapter also closes with
-> implications for business.
+> that starts from 2026, when AI began to act on people's behalf (Meta's
+> Muse, OpenAI's dots, Google's Gemini Tasks, Apple's Siri AI). It breaks
+> the relationship between humans and AI into four questions — who
+> starts, who decides, who takes responsibility, and who the relationship
+> is between — and argues that redefining that relationship means
+> reconnecting every action of AI to the purpose a person set. Its
+> primary readers are designers of user interfaces; each chapter also
+> closes with implications for business people.
 
 ## Book Content
 
@@ -18,47 +17,62 @@
 
 ## Key Facts (as stated in the book)
 
+- The book defines the interface not as the look of a screen but as the
+  arrangement between people and computers: who acts first, who decides,
+  and who takes responsibility when something goes wrong. It describes
+  the shift from a two-party relationship (a person operates a system
+  directly) to a three-party one (a person delegates a goal, AI builds
+  the steps and operates the system, and the person verifies and decides)
+
+- The book poses four questions that shape the relationship between
+  humans and AI, one per chapter: who starts (Chapter 1), who decides
+  (Chapter 2), who takes responsibility (Chapter 3), and who the
+  relationship is between (Chapter 4)
+
 - The book is built on a central contradiction: the stronger AI becomes,
   the more human verification it needs — yet the more confirmations are
-  added, the more people approve without reading, which pushes products
-  toward reducing confirmations themselves
+  added, the more people approve without reading
 
 - The book cites Anthropic's published data on Claude Code: users
-  approved 93% of manual permission prompts as they were; in a test with
-  disguised dangerous commands, people stopped 13.6% (143 of 1,053),
-  while the automated classifier stopped 89%. The book separates the two
-  kinds of numbers: a high approval rate alone is not a bad sign, since
-  many requests may in fact be safe; the problem is the 13.6%. It also
-  treats these developer-tool figures only as an analogy for consumer
-  products
+  approved 93% (March 2026) and 97% (August 2026) of permission prompts;
+  in a test where one prompt was swapped for a dangerous command, people
+  stopped 13.6% (143 of 1,053), while the automated classifier stopped
+  89%; users rejected 39% of plans but only 3% of single permission
+  prompts. The book treats these developer-tool figures only as an
+  analogy for consumer products
 
-- The book poses four design questions: where the machine should stop an
-  action without returning it to a person; in what unit a decision
-  should be returned to a person (a single action, a plan, or a result);
-  how to show enough information to judge at the moment it is returned;
-  and how to handle what cannot be undone
+- The book's core claim: the stronger AI becomes, the more the job of the
+  user interface shifts from "making people operate" to "deciding where,
+  and in what unit, people make judgments"
 
 - The book sorts companies' answers into four types, each with its
   weakness: letting a machine classifier decide (e.g., Claude Code's
   auto mode); stopping only hard-to-undo actions such as sending or
-  buying; letting people choose the scope of permission (e.g., "this
-  time only" or "always allow"); and redesigning the interaction itself
-  (Mira Murati's Thinking Machines Lab)
+  buying (Meta's Muse); letting people choose the scope of permission
+  (Google's Gemini Tasks); and redesigning the interaction itself (Mira
+  Murati's Thinking Machines Lab)
 
 - The book argues that approval screens cannot protect two things: paths
-  that bypass the screen (OS permissions, accessibility, notification
-  access) and actions that cannot be undone after execution
+  that bypass the screen (OS permissions such as notification access and
+  accessibility) and actions that cannot be undone after execution
 
 - The book argues that the counterparts of the interface now include
   people around the user (e.g., camera indicator lights on smart
-  glasses) and AI agents acting on users' behalf (e.g., Walmart's
-  agent-specific profile, entry point, and terms announced in October
-  2026, which let customers choose per-purchase approval or a spending
-  limit)
+  glasses, which bystanders can barely see) and the services AI agents
+  visit (e.g., Amazon blocking Muse in September 2026, and Walmart's
+  agent profiles, gateway, and terms announced in October 2026)
 
 - The book does not predict that "screens will disappear." It writes the
-  future as branches rather than predictions, and names observation
-  points that can be checked in 2027
+  future as three branches rather than predictions — what replaces human
+  confirmation, which device becomes the entry point, and whether
+  services block or accept agents — and names observation points that
+  can be checked in 2027
+
+- In the final chapter, starting from the author's 10:80:10 Principle,
+  the book argues that redefining the relationship between humans and AI
+  means reconnecting every action of AI to the purpose a person set,
+  and that confirmation fails because it is designed as approval rather
+  than as evaluation against that purpose
 
 ## Author & Full Catalog
 
